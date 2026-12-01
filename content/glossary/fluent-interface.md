@@ -43,6 +43,6 @@ var message = new EmailBuilder()
 
 ## Related terms
 - [Extension method](/glossary/extension-method) (commonly used in fluent APIs)
-- [Builder pattern](/notes/csharp-linq-basics) (uses method chaining)
+- [Builder pattern](/glossary/builder-pattern) (uses method chaining)
 - [LINQ](/glossary/linq) (the quintessential fluent API)
 
