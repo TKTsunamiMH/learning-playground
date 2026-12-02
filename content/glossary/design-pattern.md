@@ -28,6 +28,9 @@ var request = new HttpRequestBuilder()
     .AddHeader("Authorization", "Bearer token")
     .WithTimeout(30)
     .Build();
+
+// Or, to choose which payment type to create:
+var payment = PaymentFactory.Create("paypal");  // Returns IPayment
 ```
 
 ## Why patterns matter
@@ -38,7 +41,8 @@ var request = new HttpRequestBuilder()
 
 ## Related terms
 - [Builder pattern](/glossary/builder-pattern) (a specific creational pattern)
-- [Factory method](/glossary/factory-method) (another creational pattern)
+- [Factory pattern](/glossary/factory-pattern) (another creational pattern)
+- [Factory Method](/glossary/factory-method) (a specific factory variant)
 - Singleton (a creational pattern for single instances)
 - Observer (a behavioral pattern for event handling)
 

@@ -67,4 +67,8 @@ var fromConfig = DatabaseConnection.CreateFromConfig(config);
 - Singleton (a factory-like pattern for single instances)
 
 ## Learn more
-- [Builder Alternatives and When to Use Builder](/content/notes/csharp-builder-alternatives-and-when-to-use.md) – Comparison with other creation patterns
+- [Factory Method Pattern](/content/notes/csharp-factory-method-pattern.md) – Classic GoF inheritance-based factory
+- [Factory Pattern Basics](/content/notes/csharp-factory-pattern-basics.md) – Overview of all factory forms
+- [Simple Factory and Static Factory Methods](/content/notes/csharp-simple-factory-and-static-factory-methods.md) – The simplest and most common form
+- [Factory vs. Builder and When to Use](/content/notes/csharp-factory-vs-builder-and-when-to-use.md) – Comparison with other creation patterns
+- [Factory Pattern Cheatsheet](/content/cheatsheets/csharp-factory-pattern-cheatsheet.md) – Quick reference

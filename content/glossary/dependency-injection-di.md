@@ -20,7 +20,8 @@ builder.Services.AddScoped<IOrderService, OrderService>();
 ```
 
 ## Related terms
+- [Factory pattern](/glossary/factory-pattern) (sometimes combined with DI for runtime decisions)
+- [Service locator](/glossary/service-locator) (anti-pattern to avoid; use DI instead)
 - [IoC](/glossary/ioc)
 - [Clean Architecture](/glossary/clean-architecture)
-- [Unit Test](/glossary/unit-test)
 
