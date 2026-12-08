@@ -7,12 +7,10 @@ date: 2026-10-29
 ---
 
 ## In short
-IoC is the broader principle that moves control of object creation and flow to a framework or container.
+Inversion of Control (IoC) is the principle that moves control of object creation or flow to a framework or caller instead of the class itself.
 
 ## What it means for a .NET Full Stack developer
-DI in ASP.NET Core is one concrete way to apply IoC.  
-Instead of manually wiring every dependency, the container resolves them for you.  
-This helps modular design and keeps app startup configuration centralized.
+DI in ASP.NET Core is one concrete way to apply IoC. The container creates services and resolves constructor dependencies, while application classes consume them. IoC is broader than DI; frameworks, callbacks, and event systems can also apply it.
 
 ## Example
 Scenario: Controller dependencies are created by the DI container, not by `new` calls in the controller.
