@@ -20,6 +20,8 @@ app.UseAuthentication();
 app.UseAuthorization();
 ```
 
+Middleware is similar to a decorator chain, but it is a framework pipeline: each component receives the HTTP context and decides whether to call the next middleware.
+
 ## Related terms
 - [ASP.NET Core](/glossary/aspnet-core)
 - [Pipeline](/glossary/pipeline)

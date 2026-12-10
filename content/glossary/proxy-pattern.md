@@ -132,3 +132,4 @@ public void Execute(string query)
 ## Learn more
 - [Adapter vs Other Patterns](/content/notes/csharp-adapter-vs-other-patterns.md) – Proxy compared to other patterns
 - [Strategy vs Other Patterns](/content/notes/csharp-strategy-vs-other-patterns.md) – More pattern comparisons
+- [Decorator vs Other Patterns](/content/notes/csharp-decorator-vs-other-patterns.md) – Decorator and Proxy compared

@@ -9,6 +9,8 @@ date: 2026-12-03
 ## In short
 The Decorator pattern is a structural design pattern that lets you attach additional behavior to objects dynamically without altering their structure. Instead of subclassing, you wrap the object with decorator classes that add functionality.
 
+Every decorator implements the component interface and delegates to a wrapped component. See [Decorator Pattern Basics](/content/notes/csharp-decorator-pattern-basics.md).
+
 ## What it means for a C# developer
 Instead of creating subclasses for every combination of features (e.g., `EncryptedLogger`, `EncryptedCachedLogger`), you wrap objects with decorators that add one behavior each. Decorators can be stacked:
 

@@ -48,6 +48,7 @@ var payment = PaymentFactory.Create("paypal");  // Returns IPayment
 - [Facade pattern](/glossary/facade-pattern) (another structural pattern)
 - Singleton (a creational pattern for single instances)
 - Observer (a behavioral pattern for event handling)
+- [Chain of Responsibility](/glossary/chain-of-responsibility) (a behavioral pattern)
 
 ## Learn more
 - Gang of Four book: *Design Patterns: Elements of Reusable Object-Oriented Software*
