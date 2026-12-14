@@ -15,7 +15,7 @@ Design patterns are like best practices or recipes. Rather than inventing a solu
 **Common types of patterns:**
 - **Creational** – How to create objects: Factory, Builder, Singleton
 - **Structural** – How to compose objects and classes: [Adapter](/glossary/adapter-pattern), [Decorator](/glossary/decorator-pattern), [Facade](/glossary/facade-pattern), [Proxy](/glossary/proxy-pattern)
-- **Behavioral** – How objects interact and distribute responsibility: Observer, Strategy, Command
+- **Behavioral** – How objects interact and distribute responsibility: Observer, Strategy, Command, [Mediator](/glossary/mediator-pattern)
 
 ## Example
 ```csharp

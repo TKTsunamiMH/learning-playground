@@ -7,50 +7,42 @@ date: 2026-12-09
 ---
 
 ## In short
-The Facade pattern provides a single, simplified interface to a complex subsystem of many classes and interactions. Instead of clients dealing with many related classes directly, they use a facade that orchestrates the complex behavior and hides the details.
+The **Facade pattern** provides a new, simplified interface to a complex subsystem of many classes. A client calls a use case, while the facade coordinates the subsystem and hides the required order.
 
 ## What it means for a C# developer
-When you have a complex system with many classes that must work together, create a facade that offers a few key operations and handles all the internal complexity.
+When several classes must work together, expose a small use-case interface rather than requiring every client to know the subsystem.
 
 ```csharp
-// Complex subsystem: many classes, many methods
-public class ReportEngine { public void Compile(string template) { } }
-public class DataProcessor { public List<Record> Process(List<string> raw) { } }
-public class Formatter { public string Format(List<Record> data) { } }
-public class Scheduler { public void Schedule(string report, DateTime time) { } }
-
-// Facade: simple interface to complex subsystem
-public class ReportFacade
+public sealed class ReportFacade
 {
+    private readonly ReportEngine _engine;
+    private readonly DataProcessor _processor;
+    private readonly Formatter _formatter;
+
+    public ReportFacade(
+        ReportEngine engine,
+        DataProcessor processor,
+        Formatter formatter)
+    {
+        _engine = engine;
+        _processor = processor;
+        _formatter = formatter;
+    }
+
     public void GenerateReport(string template, List<string> rawData)
     {
-        var processor = new DataProcessor();
-        var data = processor.Process(rawData);
-
-        var formatter = new Formatter();
-        var formatted = formatter.Format(data);
-
-        var engine = new ReportEngine();
-        engine.Compile(formatted);
-    }
-
-    public void ScheduleReport(string reportName, DateTime time)
-    {
-        var scheduler = new Scheduler();
-        scheduler.Schedule(reportName, time);
+        var data = _processor.Process(rawData);
+        var formatted = _formatter.Format(data);
+        _engine.Compile(template, formatted);
     }
 }
-
-// Client: clean, simple usage
-var facade = new ReportFacade();
-facade.GenerateReport("template", rawData);
 ```
 
 ## Why it's useful
-- **Simplifies complex interfaces**: One method instead of coordinating many.
-- **Decouples clients from subsystem**: Changes to internal implementation don't affect clients.
-- **Organizes code**: Complex logic is in the facade, not scattered through clients.
-- **Encapsulation**: Hides implementation details and interdependencies.
+- A facade keeps orchestration in one place.
+- Subsystem classes remain usable by advanced clients.
+- Constructor-injected dependencies make the facade replaceable and testable.
+- A thin facade coordinates; reusable business rules belong elsewhere.
 
 ## Facade vs Adapter
 - **Facade**: Provides a simple interface to a *complex subsystem*.
@@ -64,9 +56,15 @@ facade.GenerateReport("template", rawData);
 
 ## Related terms
 - [Adapter pattern](/glossary/adapter-pattern) (similar structure, different purpose)
+- [Mediator pattern](/glossary/mediator-pattern)
+- [Service layer](/glossary/service-layer)
+- [Law of Demeter](/glossary/law-of-demeter)
+- [God object](/glossary/god-object)
 - [Design pattern](/glossary/design-pattern) (broader category)
-- [Composition](/glossary/composition) (how facades work)
+- [Composition](/glossary/composition)
 
 ## Learn more
 - [Adapter vs Other Patterns](/content/notes/csharp-adapter-vs-other-patterns.md) – Facade compared to other patterns
+- [Facade Pattern Basics](/content/notes/csharp-facade-pattern-basics.md)
+- [Facade Pattern Cheatsheet](/content/cheatsheets/csharp-facade-pattern-cheatsheet.md)
 - [Strategy vs Other Patterns](/content/notes/csharp-strategy-vs-other-patterns.md) – More pattern comparisons
