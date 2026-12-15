@@ -36,6 +36,12 @@
     "sortOrder": 50
   },
   {
+    "name": "Software Design",
+    "description": "UML, software architecture, design communication, and modeling concepts.",
+    "icon": "🏗️",
+    "sortOrder": 55
+  },
+  {
     "name": "C#",
     "description": "C# language fundamentals, OOP concepts, and .NET ecosystem essentials.",
     "icon": "💙",

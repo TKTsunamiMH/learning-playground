@@ -158,3 +158,7 @@ pie title Distribution
 - Use `subgraph` to group related nodes
 - Add `style nodeId fill:#color` to customize appearance
 - Test complex diagrams incrementally
+
+## UML links
+
+For UML notation and relationship semantics, see the [UML Cheatsheet](/content/cheatsheets/uml-cheatsheet.md) and the [UML notes](/content/notes/uml-what-and-why.md).
