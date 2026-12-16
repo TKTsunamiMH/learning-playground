@@ -54,6 +54,12 @@
     "sortOrder": 46
   },
   {
+    "name": "AI & .NET",
+    "description": "Using local and hosted AI models in .NET applications.",
+    "icon": "🤖",
+    "sortOrder": 47
+  },
+  {
     "name": "General",
     "description": "Miscellaneous notes that do not fit a specific topic yet.",
     "icon": "🗂️",

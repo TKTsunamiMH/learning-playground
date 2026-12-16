@@ -14,6 +14,8 @@ A .NET backend can retrieve relevant content from a knowledge store before calli
 This reduces hallucinations and improves domain-specific answers.  
 You still need source attribution, security filtering, and evaluation checks.
 
+RAG stores private or domain-specific context separately from model weights, but retrieved text can still be wrong or unsafe.
+
 ## Example
 Scenario: Retrieve top 5 policy snippets, then ask LLM to answer using only those snippets.
 

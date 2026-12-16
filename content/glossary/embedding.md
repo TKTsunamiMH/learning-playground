@@ -14,6 +14,8 @@ Embeddings enable semantic search and retrieval by meaning, not exact keyword ma
 You can store vectors with source metadata and query similar items at runtime.  
 This is a common building block for RAG systems in enterprise apps.
 
+Use one embedding model consistently: vectors from different models should not be compared directly.
+
 ## Example
 Scenario: Convert docs to embeddings, then fetch the most similar chunks to a user query.
 
