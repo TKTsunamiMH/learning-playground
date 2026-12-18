@@ -7,14 +7,15 @@ date: 2026-12-16
 ---
 
 ## In short
-A streaming response sends generated text in small pieces instead of waiting for the whole answer.
+A streaming response sends generated text or content updates in small pieces instead of waiting for the complete answer.
 
 ## What it means for a .NET Full Stack developer
-It improves perceived responsiveness in chat interfaces. Native Ollama APIs return newline-delimited JSON objects when streaming; applications should process each object as it arrives.
+It improves perceived responsiveness in chat interfaces. `IChatClient` exposes this as `IAsyncEnumerable<ChatResponseUpdate>` and the current API offers `ToChatResponseAsync` to combine updates. Native providers may use server-sent or newline-delimited formats internally.
 
 ## Example
-Read a streaming chat response line by line and append tokens to a console or UI.
+Await the chat updates and append `update.Text` as it arrives. Do not assume providers send complete words or that every update contains text.
 
 ## Related terms
 - [Inference](/glossary/inference)
 - [Ollama](/glossary/ollama)
+- [IChatClient](/glossary/ichatclient)
