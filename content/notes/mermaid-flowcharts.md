@@ -112,3 +112,11 @@ graph TD
 - Add labels with `-->|label|` syntax
 - Group with `subgraph`
 - Style nodes with `style nodeId fill:#color`
+
+## Go deeper
+
+- [Flowchart layout and direction](/content/notes/mermaid-flowchart-layout-and-direction.md)
+- [Flowchart nodes, links and text](/content/notes/mermaid-flowchart-nodes-links-and-text.md)
+- [Flowchart styling and themes](/content/notes/mermaid-flowchart-styling-and-themes.md)
+- [Flowchart patterns for developers](/content/notes/mermaid-flowchart-patterns-for-developers.md)
+- [Flowcharts in practice and troubleshooting](/content/notes/mermaid-flowcharts-in-practice-and-troubleshooting.md)
